@@ -1,4 +1,10 @@
-const Card = (props ) => {
+type CardProps = {
+    name: string;
+    rollno: number;
+    day: string;
+};
+
+const Card = (props: CardProps) => {
     return ( 
         <>
         <h1>Name:{props.name}</h1>
